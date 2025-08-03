@@ -1,1 +1,2 @@
 form { display: flex; flex-direction: column; width: 300px; margin: auto; }
+@media(max-width:600px){ form { width: 90%; } }
